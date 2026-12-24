@@ -1,0 +1,15 @@
+metric,value
+total_completion_time_s,11.4334
+completed,1000
+failed,0
+reassigned_task_count,0
+reassignment_events,0
+dispatch_retransmits,29
+duplicate_results_dropped,29
+invalid_results,0
+late_results_accepted,0
+workers_registered,4
+worker_dead_events,0
+packets_in,1077
+packets_out,2122
+invalid_packets_dropped,0

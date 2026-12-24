@@ -1,0 +1,11 @@
+config,run,folder,passed,window,timer,completed,total_completion_time_s,reassigned_task_count,duplicate_results_dropped,worker_idle_time_ms,worker_compute_time_ms,idle_share_percent,dispatch_retransmits,result_retransmits,duplicate_executions,worker_dead_events,packets_total
+baseline,1,baseline/run_1_seed17_20261224-170856,True,1,adaptive,1000,2.2388,0,0,466.9,8488.1,5.2,0,0,0,0,3040
+baseline,2,baseline/run_2_seed17_20261224-170900,True,1,adaptive,1000,2.2898,0,0,432.6,8724.1,4.7,0,0,0,0,3040
+baseline,3,baseline/run_3_seed17_20261224-170905,True,1,adaptive,1000,2.2243,0,0,500.3,8396.0,5.6,0,0,0,0,3040
+baseline,4,baseline/run_4_seed17_20261224-170909,True,1,adaptive,1000,2.3296,0,0,449.3,8869.4,4.8,0,0,0,0,3040
+baseline,5,baseline/run_5_seed17_20261224-170914,True,1,adaptive,1000,2.2754,0,0,486.7,8614.6,5.3,0,0,0,0,3040
+crash,1,crash/run_1_seed17_20261224-170918,True,1,adaptive,1000,2.6111,1,0,422.1,7411.5,5.4,1,0,1,0,3038
+crash,2,crash/run_2_seed17_20261224-170923,True,1,adaptive,1000,2.7078,1,0,539.4,7581.8,6.6,1,0,1,0,3038
+crash,3,crash/run_3_seed17_20261224-170928,True,1,adaptive,1000,2.6282,1,0,433.5,7450.5,5.5,1,0,1,0,3038
+crash,4,crash/run_4_seed17_20261224-170933,True,1,adaptive,1000,2.5656,1,0,430.6,7266.3,5.6,1,0,1,0,3038
+crash,5,crash/run_5_seed17_20261224-170937,True,1,adaptive,1000,2.5614,1,0,434.9,7249.1,5.7,1,0,1,0,3038

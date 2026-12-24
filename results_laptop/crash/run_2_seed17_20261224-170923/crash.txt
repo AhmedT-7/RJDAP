@@ -1,0 +1,1 @@
+2026-12-24T17:09:25.249093 worker 1 hard-killed after 60 results

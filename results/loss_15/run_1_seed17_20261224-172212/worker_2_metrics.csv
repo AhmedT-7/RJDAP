@@ -1,0 +1,10 @@
+metric,value
+worker_id,2
+tasks_computed,263
+cache_hits,18
+result_retransmits,72
+results_given_up,0
+join_attempts,2
+active_time_ms,37898.3
+compute_time_ms,2082.1
+worker_idle_time_ms,35816.2

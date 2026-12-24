@@ -1,0 +1,2 @@
+# no netem impairment
+# cleanup: sudo tc qdisc del dev lo root

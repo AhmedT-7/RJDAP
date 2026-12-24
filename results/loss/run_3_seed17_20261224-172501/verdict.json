@@ -1,0 +1,85 @@
+{
+  "config": "loss",
+  "passed": true,
+  "checks": {
+    "every_task_accepted_exactly_once": true,
+    "no_failed_tasks": true,
+    "server_exit_ok": true,
+    "workers_exit_ok": true,
+    "result_retransmits_bounded": true,
+    "duplicate_suppression_triggered": true
+  },
+  "window": 1,
+  "timer": "adaptive",
+  "duplicate_executions": 3,
+  "max_result_retransmits_per_task": 2,
+  "server_exit": 0,
+  "worker_exit": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0
+  },
+  "metrics": {
+    "total_completion_time_s": "22.1565",
+    "completed": "1000",
+    "failed": "0",
+    "reassigned_task_count": "13",
+    "reassignment_events": "14",
+    "dispatch_retransmits": "170",
+    "duplicate_results_dropped": "104",
+    "invalid_results": "0",
+    "late_results_accepted": "0",
+    "workers_registered": "4",
+    "worker_dead_events": "0",
+    "packets_in": "1188",
+    "packets_out": "2388",
+    "invalid_packets_dropped": "0"
+  },
+  "workers": {
+    "1": {
+      "worker_id": "1",
+      "tasks_computed": "287",
+      "cache_hits": "13",
+      "result_retransmits": "55",
+      "results_given_up": "0",
+      "join_attempts": "1",
+      "active_time_ms": "22165.8",
+      "compute_time_ms": "2134.6",
+      "worker_idle_time_ms": "20031.2"
+    },
+    "2": {
+      "worker_id": "2",
+      "tasks_computed": "148",
+      "cache_hits": "9",
+      "result_retransmits": "29",
+      "results_given_up": "0",
+      "join_attempts": "2",
+      "active_time_ms": "21693.4",
+      "compute_time_ms": "1116.0",
+      "worker_idle_time_ms": "20577.4"
+    },
+    "3": {
+      "worker_id": "3",
+      "tasks_computed": "233",
+      "cache_hits": "13",
+      "result_retransmits": "37",
+      "results_given_up": "0",
+      "join_attempts": "2",
+      "active_time_ms": "22150.9",
+      "compute_time_ms": "1855.4",
+      "worker_idle_time_ms": "20295.6"
+    },
+    "4": {
+      "worker_id": "4",
+      "tasks_computed": "335",
+      "cache_hits": "20",
+      "result_retransmits": "46",
+      "results_given_up": "0",
+      "join_attempts": "1",
+      "active_time_ms": "22169.7",
+      "compute_time_ms": "2547.8",
+      "worker_idle_time_ms": "19621.9"
+    }
+  }
+}

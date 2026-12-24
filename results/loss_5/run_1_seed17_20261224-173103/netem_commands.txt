@@ -1,0 +1,2 @@
+sudo tc qdisc add dev lo root netem loss 5%
+# cleanup: sudo tc qdisc del dev lo root

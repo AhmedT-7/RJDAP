@@ -1,0 +1,12 @@
+RJDAP pcap excerpts, decoded from the captured .pcap files by tests/analyzer.py
+The capture sees packets as they are delivered: a packet dropped by netem never appears.
+
+Worker crash: resend to dead worker 1 (attempt 2), then reassignment to a live worker (attempt 3)
+source: crash/run_1_seed17_20261224-170918
+   time_s  src->dst      type           task wkr att frag  len  crc32     payload
+    0.601  server->wkr   TASK_DISPATCH   254   1   1  1/1   80  e95a04a2  5060000:5080000:5468
+    0.802  server->wkr   TASK_DISPATCH   254   1   2  1/1   80  e95a04a2  5060000:5080000:5468
+    1.210  server->wkr   TASK_DISPATCH   254   4   3  1/1   80  e95a04a2  5060000:5080000:5468
+    1.218  wkr->server   TASK_RESULT     254   4   3  1/1    7  dc635f57  5071979
+    1.218  server->wkr   ACK_RESULT      254   4   3  1/1    0  00000000  
+

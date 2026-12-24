@@ -220,3 +220,9 @@ __marimo__/
 .streamlit/secrets.toml
 
 !logs/*.log
+
+# Phase 3 experiment results
+!results/**/*.log
+!results_laptop/**/*.log
+local_results/
+my_results/

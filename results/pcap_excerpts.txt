@@ -1,0 +1,34 @@
+RJDAP pcap excerpts, decoded from the captured .pcap files by tests/analyzer.py
+The capture sees packets as they are delivered: a packet dropped by netem never appears.
+
+Lost ACK (10% loss): the worker resends its result; the server drops the duplicate and ACKs again
+source: loss/run_1_seed17_20261224-172411
+   time_s  src->dst      type           task wkr att frag  len  crc32     payload
+    0.547  server->wkr   TASK_DISPATCH     1   1   1  1/1   72  a2973bb1  0:20000:70711490508e
+    0.584  wkr->server   TASK_RESULT       1   1   1  1/1    5  ecc4ebd2  17104
+    0.890  wkr->server   TASK_RESULT       1   1   1  1/1    5  ecc4ebd2  17104
+    0.899  server->wkr   ACK_RESULT        1   1   1  1/1    0  00000000  
+
+Lost dispatch (10% loss): attempt 1 never arrives; the server times out and sends attempt 2
+source: loss/run_1_seed17_20261224-172411
+   time_s  src->dst      type           task wkr att frag  len  crc32     payload
+    0.806  server->wkr   TASK_DISPATCH     7   4   2  1/1   78  207bd711  120000:140000:49523a
+    1.159  wkr->server   TASK_RESULT       7   4   2  1/1    6  2d2282af  137700
+    1.161  server->wkr   ACK_RESULT        7   4   2  1/1    0  00000000  
+
+Worker crash: resend to dead worker 1 (attempt 2), then reassignment to a live worker (attempt 3)
+source: crash/run_1_seed17_20261224-172311
+   time_s  src->dst      type           task wkr att frag  len  crc32     payload
+    2.110  server->wkr   TASK_DISPATCH   249   1   1  1/1   80  1422a9d8  4960000:4980000:1da0
+    2.330  server->wkr   TASK_DISPATCH   249   1   2  1/1   80  1422a9d8  4960000:4980000:1da0
+    2.733  server->wkr   TASK_DISPATCH   249   4   3  1/1   80  1422a9d8  4960000:4980000:1da0
+    2.736  wkr->server   TASK_RESULT     249   4   3  1/1    7  25fafb8b  4962415
+    2.769  server->wkr   ACK_RESULT      249   4   3  1/1    0  00000000  
+
+Delayed ACK (150 ms on server outbound): the ACK is late but no retransmission is needed
+source: delay/run_1_seed17_20261224-172614
+   time_s  src->dst      type           task wkr att frag  len  crc32     payload
+    0.255  server->wkr   TASK_DISPATCH     1   1   1  1/1   72  a2973bb1  0:20000:70711490508e
+    0.278  wkr->server   TASK_RESULT       1   1   1  1/1    5  ecc4ebd2  17104
+    0.434  server->wkr   ACK_RESULT        1   1   1  1/1    0  00000000  
+
